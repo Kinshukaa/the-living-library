@@ -34,6 +34,7 @@ export type Database = {
           url: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           color?: string
@@ -83,6 +84,7 @@ export type Database = {
           kind: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -121,6 +123,7 @@ export type Database = {
           pet_last_fed_at: string | null
           pet_type: string
         }
+        ComputedFields: never
         Insert: {
           cat_name?: string
           created_at?: string
