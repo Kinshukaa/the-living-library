@@ -9,6 +9,9 @@
 - [x] Desk candle that burns while reading.
 - [x] Spoiler-free AI line explainer.
 # Current asks
+- [ ] Expand moving-in author choices to the agreed 34 names, with author-only choices and unlimited selections.
+- [ ] Explain that each selected author adds one classic, and offer a clean start with empty shelves.
+- [ ] Verify author onboarding, empty-start behavior, shelf management, and dog-ear toggling.
 - [x] Test opening, page turns, highlighting, companion; fix failures.
 - [x] Explain Project Hail Mary starter book.
 - [x] Refresh GitHub README (concise, professional) with full feature summary.
