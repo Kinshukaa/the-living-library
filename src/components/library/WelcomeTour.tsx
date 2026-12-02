@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 
 export const TOUR_STEPS = [
-  { icon: "🏡", title: "Welcome to your library", body: "Bookscape is a cosy room for everything you love to read: books, newsletters, clippings, essays and research. Here's a quick look around. It takes about a minute." },
+  { icon: "🏡", title: "Welcome to your library", body: "BookScape is a cosy room for everything you love to read: books, newsletters, clippings, essays and research. Here's a quick look around. It takes about a minute." },
   { icon: "📖", title: "Add what you read", body: "Tap “Add” to put a book, article or newsletter on a genre shelf. You can edit it any time. The to-read pile on the floor only holds things you choose to put there." },
   { icon: "🪵", title: "Shelves and rooms", body: "Each genre has its own shelf. Use the room buttons to visit one genre, “Arrange books” to reorder them, and “Shelves” to add or remove genres. Books you open often show wear, and unopened ones stay pristine." },
   { icon: "🔎", title: "Find anything", body: "Search titles and authors, filter by type, genre or status, switch to a simple list, or tap “Surprise me” to pull out something you've been ignoring." },
@@ -12,7 +12,7 @@ export const TOUR_STEPS = [
   { icon: "📰", title: "Newsletters look like newspapers", body: "Newsletters and clippings sit on the shelf as folded newspapers tied with twine, and open in a print-style layout with a masthead and columns." },
   { icon: "🐾", title: "Meet your pet", body: "Your cat or dog lives in the corner. Tap to pet it, give it a name, switch between cat and dog, and feed it. It gets hungry every few hours and will remind you to come back." },
   { icon: "🎶", title: "Background music", body: "Open “Music” to play rain on the window, lo-fi beats, classical piano or a crackling fire, or import your own songs. Change the volume or turn it off whenever you like." },
-  { icon: "🔔", title: "Can your pet send you reminders?", body: "Allow notifications and your pet can let you know when it's hungry, even while Bookscape is in another tab. You can change this later in your browser settings.", notify: true },
+  { icon: "🔔", title: "Can your pet send you reminders?", body: "Allow notifications and your pet can let you know when it's hungry, even while BookScape is in another tab. You can change this later in your browser settings.", notify: true },
 ] as const;
 
 export const tourKey = (userId: string) => `bookscape-tour-done-${userId}`;
@@ -29,7 +29,7 @@ export function WelcomeTour({ userId, open, onOpenChange }: { userId: string; op
     if (typeof Notification === "undefined") { toast("Your browser doesn't support notifications."); return; }
     const p = await Notification.requestPermission();
     setPerm(p);
-    if (p === "granted") { toast.success("Notifications are on."); new Notification("Bookscape", { body: "Your pet says hi. You'll hear from them when they're hungry." }); }
+    if (p === "granted") { toast.success("Notifications are on."); new Notification("BookScape", { body: "Your pet says hi. You'll hear from them when they're hungry." }); }
     else toast("No problem. Reminders will appear inside the app instead.");
   }
 

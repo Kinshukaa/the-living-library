@@ -47,6 +47,7 @@ describe("moving-in author choices", () => {
     expect(screen.getByRole("button", { name: "Agatha Christie" })).toBeInTheDocument();
     expect(screen.queryByText("Murder on the Orient Express")).not.toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Start with empty shelves" })).toBeInTheDocument();
+    expect(screen.getByText(/choosing authors adds one well-known book by each to your shelves/i)).toBeInTheDocument();
   });
 
   it("lets readers select more than three authors and shelves one classic per choice", async () => {

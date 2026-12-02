@@ -26,9 +26,9 @@ import room from "@/assets/room.jpg";
 export const Route = createFileRoute("/_authenticated/library")({
   head: () => ({
     meta: [
-      { title: "My library — Bookscape" },
+      { title: "My library — BookScape" },
       { name: "description", content: "Your shelves, your desk, your to-read pile." },
-      { property: "og:title", content: "My library — Bookscape" },
+      { property: "og:title", content: "My library — BookScape" },
       { property: "og:description", content: "Your shelves, your desk, your to-read pile." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -110,7 +110,7 @@ function Library() {
   });
   const quote = quoteOfDay((highlights.data ?? []).map(h => ({ text: h.content, by: `your highlight from ${all.find(i => i.id === h.item_id)?.title ?? "your library"}` })));
   const name = profile.data?.display_name || "reader";
-  const libName = profile.data?.library_name || "Bookscape";
+  const libName = profile.data?.library_name || "BookScape";
 
   function celebrate() { if (petType === "cat") playPurr(); setCatWiggle(c => c + 1); toast(`${catName} ${petType === "dog" ? "wags happily" : "purrs happily"}. Another book finished!`); }
   function petCat() { if (petType === "cat") playPurr(); toast(`${catName}: ${petSound(petType)} Happy you're here.`); }

@@ -6,9 +6,9 @@ import cat from "@/assets/cat.png";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bookscape — your living library" },
+      { title: "BookScape — your living library" },
       { name: "description", content: "A cozy, interactive shelf for books, essays, newsletters and research you love." },
-      { property: "og:title", content: "Bookscape — your living library" },
+      { property: "og:title", content: "BookScape — your living library" },
       { property: "og:description", content: "A cozy, interactive shelf for books, essays, newsletters and research you love." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -23,7 +23,7 @@ function Index() {
       <img src={room} alt="Cozy reading corner with plants and fairy lights" className="absolute inset-0 h-full w-full object-cover" width={1920} height={1088} />
       <div className="glass relative max-w-xl rounded-3xl p-10 text-center shadow-2xl">
         <p className="text-sm uppercase tracking-[0.3em] text-muted-foreground">Welcome to</p>
-        <h1 className="mt-2 text-6xl font-semibold">Bookscape</h1>
+        <h1 className="mt-2 text-6xl font-semibold">BookScape</h1>
         <p className="mt-4 text-lg text-muted-foreground">
           A shelf that remembers what you read. Books get dog-eared, saved articles pile up on the floor,
           and the lighting follows your day.

@@ -1,4 +1,4 @@
-# Bookscape
+# BookScape
 
 **A cozy, personal library for books, essays, newsletters, clippings and research — that remembers what you pay attention to.**
 
@@ -8,13 +8,13 @@
 
 ## Why
 
-Reading lists are flat. Bookscape turns them into a room: shelves by theme, a reading desk, a guilty to-read pile on the floor, and a pet who notices when you finish something. Your shelf becomes a visual record of your attention.
+Reading lists are flat. BookScape turns them into a room: shelves by theme, a reading desk, a guilty to-read pile on the floor, and a pet who notices when you finish something. Your shelf becomes a visual record of your attention.
 
 ## Features
 
 **Library**
 - Themed shelves ("rooms") for books, newsletters, clippings, articles, research papers and essays
-- Starter collection on sign-up (e.g. *The Forest of Enchantments*, *Atomic Habits*, *You Had Me at Hello*, Nature and Feinstein research articles)
+- First-visit setup: choose favourite authors, books and newsletters to add, or start with completely empty shelves
 - Add and edit any item, with quick emoji buttons that drop into the title, author or note at your cursor
 - New items land on a genre shelf; the floor pile only takes what you deliberately put there
 - Create or remove genres; books on a removed shelf are reassigned first
@@ -56,7 +56,9 @@ Reading lists are flat. Bookscape turns them into a room: shelves by theme, a re
 - Import your own audio files; they stay on your device
 
 **First visit**
-- A guided tour of every feature, with a step that asks for notification permission
+- Choose any number of favourite authors; one well-known book by each is added to a shelf
+- Choose favourite books or newsletters, or start from scratch with empty shelves
+- A step-by-step first-book guide and a guided tour, including an optional notification-permission prompt
 - An empty library that invites you to add a first book, instead of a blank room
 
 **Accounts**

@@ -10,10 +10,10 @@ import room from "@/assets/room.jpg";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in — Bookscape" },
-      { name: "description", content: "Step into your Bookscape library." },
-      { property: "og:title", content: "Sign in — Bookscape" },
-      { property: "og:description", content: "Step into your Bookscape library." },
+      { title: "Sign in — BookScape" },
+      { name: "description", content: "Step into your BookScape library." },
+      { property: "og:title", content: "Sign in — BookScape" },
+      { property: "og:description", content: "Step into your BookScape library." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -65,7 +65,7 @@ function AuthPage() {
     <div className="relative flex min-h-screen items-center justify-center p-4">
       <img src={room} alt="" className="absolute inset-0 h-full w-full object-cover" width={1920} height={1088} />
       <div className="glass relative w-full max-w-sm rounded-2xl p-8 shadow-2xl">
-        <h1 className="text-3xl font-semibold">Bookscape</h1>
+        <h1 className="text-3xl font-semibold">BookScape</h1>
         <p className="mt-1 text-sm text-muted-foreground">
           {mode === "in" ? "Welcome back. The cat kept your seat warm." : "Make yourself a library."}
         </p>

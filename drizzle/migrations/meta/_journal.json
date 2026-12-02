@@ -29,6 +29,13 @@
       "when": 1793965282319,
       "tag": "0003_add_dog_ear_and_onboarding",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796216874427,
+      "tag": "0004_first_visit_onboarding_and_brand_name",
+      "breakpoints": true
     }
   ]
 }
