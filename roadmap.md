@@ -24,7 +24,13 @@
 - [x] Keep the stationary pet anchored in the library's lower-right corner.
 
 # Next features
-- [ ] Multi-turn, spoiler-free companion conversations that stay grounded in the selected book.
+- [ ] Distinct reading tools: coloured passage highlights, desk pins, a separate book notepad, and a floating follow-up companion.
+- [ ] Make companion follow-ups spoiler-safe and grounded in the currently read book.
+- [ ] Improve the PDF reader with faithful page visuals, diagrams, editable extracted text, and formatting preservation.
+- [ ] Allow readers to reorder shelves vertically and persist their chosen order.
+- [ ] Add a private app-feedback suggestion box and creator-only inbox.
+- [ ] Verify first-time onboarding, reading tools, PDF upload, shelf order, and feedback access.
+- [ ] Commit the finished updates for GitHub sync.
 - [ ] Detective board connecting related books and articles.
 - [ ] Newsletter mailbox for new and unread issues.
 - [ ] Dust and cleaning interactions for saved-but-unopened books.
