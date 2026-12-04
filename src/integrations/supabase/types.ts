@@ -14,6 +14,37 @@ export type Database = {
   }
   public: {
     Tables: {
+      app_feedback: {
+        Row: {
+          admin_note: string | null
+          category: string
+          created_at: string
+          id: string
+          message: string
+          status: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          admin_note?: string | null
+          category: string
+          created_at?: string
+          id?: string
+          message: string
+          status?: string
+          user_id: string
+        }
+        Update: {
+          admin_note?: string | null
+          category?: string
+          created_at?: string
+          id?: string
+          message?: string
+          status?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       items: {
         Row: {
           author: string | null
@@ -77,28 +108,37 @@ export type Database = {
       }
       notes: {
         Row: {
+          color: string
           content: string
           created_at: string
           id: string
           item_id: string
           kind: string
+          page_number: number | null
+          selected_text: string | null
           user_id: string
         }
         ComputedFields: never
         Insert: {
+          color?: string
           content: string
           created_at?: string
           id?: string
           item_id: string
           kind?: string
+          page_number?: number | null
+          selected_text?: string | null
           user_id: string
         }
         Update: {
+          color?: string
           content?: string
           created_at?: string
           id?: string
           item_id?: string
           kind?: string
+          page_number?: number | null
+          selected_text?: string | null
           user_id?: string
         }
         Relationships: [
@@ -122,6 +162,7 @@ export type Database = {
           onboarded: boolean
           pet_last_fed_at: string | null
           pet_type: string
+          shelf_order: string[]
         }
         ComputedFields: never
         Insert: {
@@ -134,6 +175,7 @@ export type Database = {
           onboarded?: boolean
           pet_last_fed_at?: string | null
           pet_type?: string
+          shelf_order?: string[]
         }
         Update: {
           cat_name?: string
@@ -145,6 +187,7 @@ export type Database = {
           onboarded?: boolean
           pet_last_fed_at?: string | null
           pet_type?: string
+          shelf_order?: string[]
         }
         Relationships: []
       }

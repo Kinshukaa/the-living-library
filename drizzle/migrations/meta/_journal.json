@@ -36,6 +36,13 @@
       "when": 1796216874427,
       "tag": "0004_first_visit_onboarding_and_brand_name",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796387096045,
+      "tag": "0005_reading_tools_feedback_and_shelf_order",
+      "breakpoints": true
     }
   ]
 }
